@@ -1,0 +1,23 @@
+Package: videogameR
+Title: Easily Install and Load Video Game Data Packages
+Version: 0.1.0
+Authors@R: 
+    person("Phillip", "Black",
+           email = "pblack@gameeconomistconsulting.com",
+           role = c("aut", "cre"))
+Author: Phillip Black [aut, cre]
+Maintainer: Phillip Black <pblack@gameeconomistconsulting.com>
+Description: A meta-package that unifies access to various video game data APIs
+    by automatically attaching VideoGameInsightsR, SensorTowerR, and FortniteR.
+    Inspired by the tidyverse, this package provides a single entry point for
+    video game market intelligence, daily active users estimation, and ecosystem
+    analytics.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+Depends: R (>= 4.1.0)
+Imports:
+    VideoGameInsightsR,
+    SensorTowerR,
+    FortniteR,
+    cli
